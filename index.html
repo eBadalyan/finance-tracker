@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Финансы">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <title>Мой финансовый план</title>
   <style>
     :root{
@@ -32,6 +32,15 @@
     .page{display:none}.page.active{display:block}.mobile-nav{display:none}.subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.balance-line{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.balance-line:last-child{border:0}.balance-line span:first-child{color:var(--muted)}.small-muted{color:var(--muted);font-size:11px}.settings-section{margin-bottom:16px}.settings-section h3{font-size:14px;margin:0 0 12px}.backup-row{display:flex;gap:8px;flex-wrap:wrap}.notice{border-left:3px solid var(--yellow);padding:10px 12px;background:#302a1b;border-radius:7px;color:#f0d99f;font-size:11px;margin-top:12px}
     @media(max-width:1050px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.two-col{grid-template-columns:1fr}}
     @media(max-width:720px){.app{padding:17px 13px calc(90px + env(safe-area-inset-bottom))}.top{margin-bottom:18px}.brand h1{font-size:17px}.brandmark{width:39px;height:39px}.pill{display:none}.layout{display:block}.sidebar{display:none}.page-head{align-items:flex-start}.page-head h2{font-size:21px}.page-head .btn{padding:9px 11px;font-size:12px}.stats{gap:9px}.stats .card{padding:13px}.stat-value{font-size:20px}.stat-label{font-size:11px}.card{padding:14px;border-radius:16px}.subgrid{grid-template-columns:1fr}.mobile-nav{position:fixed;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;left:9px;right:9px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:10;background:#15243aee;backdrop-filter:blur(16px);border:1px solid #324760;border-radius:17px;padding:7px;box-shadow:0 10px 35px #0008}.mobile-nav button{border:0;background:none;color:#8296b1;font-size:10px;display:grid;justify-items:center;gap:3px;padding:4px 0}.mobile-nav button.active{color:#c9ddff}.mobile-nav i{font-style:normal;font-size:17px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.page-head p{font-size:12px}.chart-wrap{height:190px}}
+  /* Keep content clear of iPhone status bar and home indicator. */
+    @media (max-width:720px) {
+      .app { padding-top: calc(17px + env(safe-area-inset-top, 0px));
+             padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+      .top { align-items: center; }
+      .mobile-nav { bottom: calc(8px + env(safe-area-inset-bottom, 0px)); }
+      .modal-backdrop { padding-top: calc(18px + env(safe-area-inset-top, 0px));
+        padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px)); }
+    }
   </style>
 </head>
 <body>
